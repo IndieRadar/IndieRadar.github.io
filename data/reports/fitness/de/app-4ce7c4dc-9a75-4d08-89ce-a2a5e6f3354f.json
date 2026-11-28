@@ -1,0 +1,10 @@
+{
+  "appId": "4ce7c4dc-9a75-4d08-89ce-a2a5e6f3354f",
+  "appIndex": 2,
+  "appName": "MyFitnessPal",
+  "generatedAt": "2026-11-28T22:10:45.656Z",
+  "locale": "de",
+  "markdown": "# MyFitnessPal · Fitness\n\nErstellt: 29.11.2026, 03:10\n\n## **Inhalt** {#toc}\n\n- [Bugs und Stabilität](#theme-bugs_stability)\n\n\n## **Bugs und Stabilität** {#theme-bugs_stability}\n\n<!--ir-theme:bugs_stability-->\n   **Bugs und Stabilität.**\n      9 aktuelle Review(s) erwähnen bugs und stabilität.\n      Review-Fenster: 04.08.2026 - 27.11.2026\n      **Warum das zählt:** Nutzer erwähnen Crashes oder Instabilität. Nur bei Volume-Spike oder nach einem Update als actionable werten; sonst oft Baseline-Rauschen.\n\n         **Review-Beispiele:**\n            1. _Matt R_, 27.11.2026, 1/5: \"Wenn ich meine jahrelangen Statistiken irgendwie aus dieser App exportieren könnte, wäre ich in einer Sekunde weg. Ich habe ständig Probleme damit. Ein Problem besteht darin, dass die App abstürzt und wenn man dann auf etwas klickt, wird es drei- oder viermal hinzugefügt. Ein weiteres Problem besteht darin, dass durch das Kopieren einer Mahlzeit vom Vortag diese doppelt oder dreifach hinzugefügt wird, was bedeutet, dass Sie Element für Element durchgehen müssen, um die überzähligen Mahlzeiten zu löschen. Und das dritte häufige Problem, das wirklich frustrierend ist, ist, dass ich bei der Suche nach irgendeinem Lebensmittel die Meldung „Keine Ergebnisse gefunden“ erhalte. Es ist Müll. Bleib weg.\"\n            2. _Ajay Palekar_, 26.11.2026, 1/5: \"Ich war jahrelang ein begeisterter Fan von MyFitnessPal und Power-User, aber sie haben das App-Erlebnis zunehmend verschlechtert (Bugs, Updates, die das Produkt aktiv verschlechtern), bis hin zur Wut.\"\n            3. _Thorsten Mootz_, 30.08.2026, 1/5: \"Neues Update ist ganz schlimm und benutzerunfreundlich. If it's not broken, don't fix it...\"\n<!--/ir-theme-->",
+  "nicheSlug": "fitness",
+  "type": "app"
+}
