@@ -31,7 +31,7 @@
       "number": 6
     },
     {
-      "id": "50ad1dbd-0cdb-4e82-90e8-184d81e31bce",
+      "id": "5715926d-bf7f-4855-9fd9-cd8ce019916d",
       "name": "Habitify",
       "number": 7
     },
@@ -76,7 +76,7 @@
       "number": 15
     }
   ],
-  "generatedAt": "2026-11-28T22:10:23.958Z",
+  "generatedAt": "2026-11-29T22:10:24.976Z",
   "locale": "es",
   "nicheSlug": "habit-tracker"
 }

@@ -1,13 +1,13 @@
 {
   "apps": [
     {
-      "id": "9057fbf2-bd9d-47b0-8248-24123e49f911",
-      "name": "Forest",
+      "id": "92cd5e1a-c78f-43c8-9f08-de608c1abca5",
+      "name": "Notion: notes, tasks, AI",
       "number": 1
     },
     {
-      "id": "92cd5e1a-c78f-43c8-9f08-de608c1abca5",
-      "name": "Notion: notes, tasks, AI",
+      "id": "9057fbf2-bd9d-47b0-8248-24123e49f911",
+      "name": "Forest",
       "number": 2
     },
     {
@@ -41,8 +41,8 @@
       "number": 8
     },
     {
-      "id": "f85ec70d-3d67-4b16-82cb-e814b555a985",
-      "name": "Evernote",
+      "id": "79d34f9b-89c4-455d-8305-7c1899f559fa",
+      "name": "Evernote - Organizer notatek",
       "number": 9
     },
     {
@@ -76,7 +76,7 @@
       "number": 15
     }
   ],
-  "generatedAt": "2026-11-28T22:10:10.726Z",
+  "generatedAt": "2026-11-29T22:10:11.105Z",
   "locale": "es",
   "nicheSlug": "productivity"
 }
