@@ -6,8 +6,8 @@
       "number": 1
     },
     {
-      "id": "4ce7c4dc-9a75-4d08-89ce-a2a5e6f3354f",
-      "name": "MyFitnessPal",
+      "id": "8c96733f-429a-4412-8617-dfce9931e307",
+      "name": "MyFitnessPal: Calorie Counter",
       "number": 2
     },
     {
@@ -16,7 +16,7 @@
       "number": 3
     },
     {
-      "id": "f8c29b62-f532-44ab-83d4-e18b0a068720",
+      "id": "4ce7c4dc-9a75-4d08-89ce-a2a5e6f3354f",
       "name": "MyFitnessPal",
       "number": 4
     },
@@ -76,7 +76,7 @@
       "number": 15
     }
   ],
-  "generatedAt": "2026-11-29T22:10:44.623Z",
+  "generatedAt": "2026-11-30T22:12:26.977Z",
   "locale": "de",
   "nicheSlug": "fitness"
 }
