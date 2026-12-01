@@ -31,7 +31,7 @@
       "number": 6
     },
     {
-      "id": "50ad1dbd-0cdb-4e82-90e8-184d81e31bce",
+      "id": "ef6da155-414e-4acf-9688-dabb0ae37bc1",
       "name": "Habitify",
       "number": 7
     },
@@ -56,8 +56,8 @@
       "number": 11
     },
     {
-      "id": "2c5b4ccd-379d-4cd4-9112-715e0bb3247d",
-      "name": "HabitTick-Nawyki",
+      "id": "e171c386-be10-4ba9-8c91-474f9a0c1ef2",
+      "name": "HabitTick",
       "number": 12
     },
     {
@@ -76,7 +76,7 @@
       "number": 15
     }
   ],
-  "generatedAt": "2026-11-30T22:11:57.984Z",
+  "generatedAt": "2026-12-01T22:10:04.468Z",
   "locale": "es",
   "nicheSlug": "habit-tracker"
 }
