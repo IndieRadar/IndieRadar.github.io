@@ -66,17 +66,17 @@
       "number": 13
     },
     {
-      "id": "f4621345-073a-4e76-99f5-f01832a1a620",
-      "name": "Grok Bot",
+      "id": "5d01d46f-1645-42d4-9c21-4f7e747a663b",
+      "name": "Structured - Daily Planner",
       "number": 14
     },
     {
-      "id": "5d01d46f-1645-42d4-9c21-4f7e747a663b",
-      "name": "Structured - Daily Planner",
+      "id": "7aff8885-ef08-42aa-80c6-ccfb2a186b8b",
+      "name": "Google Calendar",
       "number": 15
     }
   ],
-  "generatedAt": "2026-12-01T22:09:51.170Z",
+  "generatedAt": "2026-12-02T22:09:31.625Z",
   "locale": "de",
   "nicheSlug": "productivity"
 }

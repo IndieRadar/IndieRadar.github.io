@@ -6,13 +6,13 @@
       "number": 1
     },
     {
-      "id": "aa7680a1-b563-4bc6-b174-e189a7eb830c",
-      "name": "Habit Tracker - Habit Diary",
+      "id": "5ee51211-f93a-432b-b2c2-2e050746c7d7",
+      "name": "Habitica",
       "number": 2
     },
     {
-      "id": "5ee51211-f93a-432b-b2c2-2e050746c7d7",
-      "name": "Habitica",
+      "id": "aa7680a1-b563-4bc6-b174-e189a7eb830c",
+      "name": "Habit Tracker - Habit Diary",
       "number": 3
     },
     {
@@ -21,8 +21,8 @@
       "number": 4
     },
     {
-      "id": "830db64a-7f9e-4fc5-b294-c754641ad955",
-      "name": "Fabulous: Daily Habit Tracker",
+      "id": "3d634d39-1d2f-4275-ba58-f4c11d49f64c",
+      "name": "Fabulous",
       "number": 5
     },
     {
@@ -31,7 +31,7 @@
       "number": 6
     },
     {
-      "id": "ef6da155-414e-4acf-9688-dabb0ae37bc1",
+      "id": "4a18d306-fc45-4455-802d-2d8ea1ef9561",
       "name": "Habitify",
       "number": 7
     },
@@ -76,7 +76,7 @@
       "number": 15
     }
   ],
-  "generatedAt": "2026-12-01T22:10:15.976Z",
+  "generatedAt": "2026-12-02T22:09:56.099Z",
   "locale": "fr",
   "nicheSlug": "habit-tracker"
 }
