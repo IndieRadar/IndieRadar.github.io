@@ -1,0 +1,10 @@
+{
+  "appId": "1a7f9a3a-1579-46ec-a929-6c9f944c50d9",
+  "appIndex": 14,
+  "appName": "Fit",
+  "generatedAt": "2026-12-03T22:10:54.225Z",
+  "locale": "fr",
+  "markdown": "# Fit · Fitness\n\nGénéré : 4 déc. 2026, 03:10\n\n## **Sommaire** {#toc}\n\n- [Bugs et stabilité](#theme-bugs_stability)\n\n\n## **Bugs et stabilité** {#theme-bugs_stability}\n\n<!--ir-theme:bugs_stability-->\n   **Bugs et stabilité.**\n      3 avis récents mentionnent bugs et stabilité.\n      Fenêtre d'avis : 5 août 2026 - 3 déc. 2026\n      **Pourquoi c'est important:** Les utilisateurs mentionnent des crashes ou de l'instabilité. À traiter comme actionnable seulement en cas de pic ou après une mise à jour ; sinon souvent du bruit de baseline.\n\n         **Exemples d'avis:**\n            1. _GIRISH (Dr.Girish Raj PK)_, 25 nov. 2026, 1/5: \"Pire application de suivi Fitness. Cette application présente un bug connu qui sous-estime les pas et la distance de 25 à 35 %. Cela conduit à un suivi incorrect. Il a également des problèmes d'amnésie de synchronisation\"\n            2. _Simon_, 5 août 2026, 1/5: \"cassé af. l'écran entier continue de se charger pour toujours lorsque l'application n'a pas d'Internet, même si je sais exactement ce qu'elle devrait me montrer, mais c'est tout simplement INUTILISABLE si elle n'a pas d'accès Internet 24h/24 et 7j/7.\"\n            3. _Kelly Tennent_, 1 déc. 2026, 2/5: \"n'arrête pas de me laisser tomber au milieu des entraînements. Il dira que j'ai un entraînement actif, mais lorsque je clique dessus, l'écran affiche « Voulez-vous commencer l'entraînement ? » Plutôt frustrant. Très glitch et buggé le mois dernier+. Au point que cela ne vaut tout simplement pas la peine de l’utiliser. Puisqu'il ne suit rien. 👎\"\n<!--/ir-theme-->",
+  "nicheSlug": "fitness",
+  "type": "app"
+}

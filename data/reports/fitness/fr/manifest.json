@@ -66,17 +66,17 @@
       "number": 13
     },
     {
-      "id": "8519c9ee-1ad4-439d-a5a2-e9199cad2f6d",
-      "name": "ClassPass: Fitness, Spa, Salon",
+      "id": "1a7f9a3a-1579-46ec-a929-6c9f944c50d9",
+      "name": "Fit",
       "number": 14
     },
     {
-      "id": "ca75a299-5e09-454f-8d85-71d4fe5e6752",
-      "name": "Run Tracker",
+      "id": "8519c9ee-1ad4-439d-a5a2-e9199cad2f6d",
+      "name": "ClassPass: Fitness, Spa, Salon",
       "number": 15
     }
   ],
-  "generatedAt": "2026-12-02T22:10:08.828Z",
+  "generatedAt": "2026-12-03T22:10:54.225Z",
   "locale": "fr",
   "nicheSlug": "fitness"
 }

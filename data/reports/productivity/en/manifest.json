@@ -66,8 +66,8 @@
       "number": 13
     },
     {
-      "id": "5d01d46f-1645-42d4-9c21-4f7e747a663b",
-      "name": "Structured - Daily Planner",
+      "id": "f975759f-7a02-4fbe-9979-ab364185168e",
+      "name": "Structured: Daily Planner Todo",
       "number": 14
     },
     {
@@ -76,7 +76,7 @@
       "number": 15
     }
   ],
-  "generatedAt": "2026-12-02T22:09:31.517Z",
+  "generatedAt": "2026-12-03T22:10:07.029Z",
   "locale": "en",
   "nicheSlug": "productivity"
 }

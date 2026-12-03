@@ -1,0 +1,10 @@
+{
+  "appId": "1a7f9a3a-1579-46ec-a929-6c9f944c50d9",
+  "appIndex": 14,
+  "appName": "Fit",
+  "generatedAt": "2026-12-03T22:10:54.458Z",
+  "locale": "de",
+  "markdown": "# Fit · Fitness\n\nErstellt: 04.12.2026, 03:10\n\n## **Inhalt** {#toc}\n\n- [Bugs und Stabilität](#theme-bugs_stability)\n\n\n## **Bugs und Stabilität** {#theme-bugs_stability}\n\n<!--ir-theme:bugs_stability-->\n   **Bugs und Stabilität.**\n      3 aktuelle Review(s) erwähnen bugs und stabilität.\n      Review-Fenster: 05.08.2026 - 03.12.2026\n      **Warum das zählt:** Nutzer erwähnen Crashes oder Instabilität. Nur bei Volume-Spike oder nach einem Update als actionable werten; sonst oft Baseline-Rauschen.\n\n         **Review-Beispiele:**\n            1. _GIRISH (Dr.Girish Raj PK)_, 25.11.2026, 1/5: \"Schlechteste Fitness-Tracking-App. Diese App weist einen bekannten Fehler auf, der dazu führt, dass Schritte und Entfernungen um 25–35 % zu niedrig gezählt werden. Dies führt zu einer falschen Nachverfolgung. Außerdem gibt es Probleme mit der Synchronisationsamnesie\"\n            2. _Simon_, 05.08.2026, 1/5: \"gebrochenes Af. Der gesamte Bildschirm wird ewig geladen, wenn die App keine Internetverbindung hat, obwohl ich genau weiß, was sie mir anzeigen soll, aber sie ist einfach UNBENUTZBAR, wenn sie nicht rund um die Uhr über einen Internetzugang verfügt\"\n            3. _Kelly Tennent_, 01.12.2026, 2/5: \"Ich lasse mich während des Trainings immer wieder fallen. Es wird angezeigt, dass ich ein Training aktiv habe, aber wenn ich dann darauf klicke, wird auf dem Bildschirm angezeigt: „Möchten Sie mit dem Training beginnen?“ Ziemlich frustrierend. Im letzten Monat+ sehr fehlerhaft und fehlerhaft. Bis zu dem Punkt, dass es sich einfach nicht lohnt, es zu verwenden. Da es nichts verfolgt. 👎\"\n<!--/ir-theme-->",
+  "nicheSlug": "fitness",
+  "type": "app"
+}
