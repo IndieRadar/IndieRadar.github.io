@@ -66,17 +66,17 @@
       "number": 13
     },
     {
-      "id": "1a7f9a3a-1579-46ec-a929-6c9f944c50d9",
-      "name": "Fit",
+      "id": "b2dd02be-185c-4672-8e39-ef1e7df86286",
+      "name": "Freeletics: Fitness Workouts",
       "number": 14
     },
     {
-      "id": "8519c9ee-1ad4-439d-a5a2-e9199cad2f6d",
-      "name": "ClassPass: Fitness, Spa, Salon",
+      "id": "1a7f9a3a-1579-46ec-a929-6c9f944c50d9",
+      "name": "Fit",
       "number": 15
     }
   ],
-  "generatedAt": "2026-12-03T22:10:43.504Z",
+  "generatedAt": "2026-12-04T22:11:05.593Z",
   "locale": "ru",
   "nicheSlug": "fitness"
 }

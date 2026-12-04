@@ -51,32 +51,32 @@
       "number": 10
     },
     {
-      "id": "f975759f-7a02-4fbe-9979-ab364185168e",
-      "name": "Structured: Daily Planner Todo",
-      "number": 11
-    },
-    {
       "id": "a871684c-de17-4231-b571-53c71c488fa0",
       "name": "Atoms - from Atomic Habits",
-      "number": 12
+      "number": 11
     },
     {
       "id": "e171c386-be10-4ba9-8c91-474f9a0c1ef2",
       "name": "HabitTick",
-      "number": 13
+      "number": 12
     },
     {
       "id": "51f02bd9-18ae-46a1-a06b-cd89d20c2e80",
       "name": "Habit Tracker - To-Do List",
-      "number": 14
+      "number": 13
     },
     {
       "id": "1d5d7a64-dbfa-441b-a010-4baea72aaa94",
       "name": "Mood Tracker",
+      "number": 14
+    },
+    {
+      "id": "160bf2cd-6ea1-4986-94f2-c42873ba35ae",
+      "name": "HabitNow Daily Routine Planner",
       "number": 15
     }
   ],
-  "generatedAt": "2026-12-03T22:10:36.997Z",
+  "generatedAt": "2026-12-04T22:11:04.472Z",
   "locale": "de",
   "nicheSlug": "habit-tracker"
 }

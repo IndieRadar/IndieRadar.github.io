@@ -1,0 +1,10 @@
+{
+  "appId": "b2dd02be-185c-4672-8e39-ef1e7df86286",
+  "appIndex": 14,
+  "appName": "Freeletics: Fitness Workouts",
+  "generatedAt": "2026-12-04T22:11:06.175Z",
+  "locale": "en",
+  "markdown": "# Freeletics: Fitness Workouts · Fitness\n\nGenerated: Dec 5, 2026, 3:11 AM\n\n## **Contents** {#toc}\n\n- [Bugs and stability](#theme-bugs_stability)\n\n\n## **Bugs and stability** {#theme-bugs_stability}\n\n<!--ir-theme:bugs_stability-->\n   **Bugs and stability.**\n      3 recent review(s) mention bugs and stability.\n      Review window: May 3, 2026 - Dec 3, 2026\n      **Why it matters:** Users mention crashes or instability. Treat as actionable only when volume spikes or follows an update; otherwise it is often baseline noise.\n\n         **Review examples:**\n            1. _Mark Campbell-Smith_, May 3, 2026, 1/5: \"app crashing when starting a workout. unusable at the moment\"\n            2. _James Hutchinson_, Oct 27, 2026, 2/5: \"It's very close to being very good. But close is still far when it comes to apps. It reminds me of Sonos a few years ago where the developers were so lost in their own world they lost touch with the user experience. The main issue is the lack of flexibility and customisation - let's say a particular exercise doesn't work for you.... it's very difficult to replace it. Or if you want to adapt a session to something just right - it's too hard. And today a workout started in the cooldown!\"\n            3. _Maxime Gélinas_, Oct 14, 2026, 2/5: \"I love this app, but it's broken now... Every time I reopen it I see an endless loading screen and have to clear the app storage and re-login to make it disappear. Please fix this. I don't want to switch to another app.\"\n<!--/ir-theme-->",
+  "nicheSlug": "fitness",
+  "type": "app"
+}
