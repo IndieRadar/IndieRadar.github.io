@@ -61,13 +61,13 @@
       "number": 12
     },
     {
-      "id": "78841fea-5e55-4bee-aeae-6eb57b7dab5b",
-      "name": "Collabora Office",
+      "id": "5d01d46f-1645-42d4-9c21-4f7e747a663b",
+      "name": "Structured - Daily Planner",
       "number": 13
     },
     {
-      "id": "5d01d46f-1645-42d4-9c21-4f7e747a663b",
-      "name": "Structured - Daily Planner",
+      "id": "78841fea-5e55-4bee-aeae-6eb57b7dab5b",
+      "name": "Collabora Office",
       "number": 14
     },
     {
@@ -76,7 +76,7 @@
       "number": 15
     }
   ],
-  "generatedAt": "2026-12-04T22:10:34.666Z",
+  "generatedAt": "2026-12-05T22:11:09.817Z",
   "locale": "en",
   "nicheSlug": "productivity"
 }
