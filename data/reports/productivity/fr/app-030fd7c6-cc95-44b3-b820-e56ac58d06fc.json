@@ -1,0 +1,10 @@
+{
+  "appId": "030fd7c6-cc95-44b3-b820-e56ac58d06fc",
+  "appIndex": 14,
+  "appName": "Google Keep - Notes and lists",
+  "generatedAt": "2026-12-06T22:11:09.854Z",
+  "locale": "fr",
+  "markdown": "# Google Keep - Notes and lists · Productivité\n\nGénéré : 7 déc. 2026, 03:11\n\n## **Sommaire** {#toc}\n\n- [Bugs et stabilité](#theme-bugs_stability)\n\n\n## **Bugs et stabilité** {#theme-bugs_stability}\n\n<!--ir-theme:bugs_stability-->\n   **Bugs et stabilité.**\n      4 avis récents mentionnent bugs et stabilité.\n      Fenêtre d'avis : 19 juil. 2026 - 5 déc. 2026\n      **Pourquoi c'est important:** Les utilisateurs mentionnent des crashes ou de l'instabilité. À traiter comme actionnable seulement en cas de pic ou après une mise à jour ; sinon souvent du bruit de baseline.\n\n         **Exemples d'avis:**\n            1. _Elizabeth McBride_, 5 déc. 2026, 1/5: \"Toujours incapable d'ouvrir mes notes, l'application fait en sorte que, peu importe ce que vous faites, vous ne puissiez parfois pas ouvrir vos notes. Je suis surpris que ce soit toujours un problème pour Google. c'est super énervant\"\n            2. _Michaela Hine_, 5 déc. 2026, 1/5: \"Bug - le widget ne s'actualise pas\"\n            3. _Garrett Smith_, 1 déc. 2026, 1/5: \"la dernière mise à jour l'a gâché. lorsque je supprime mes notes du widget, elles apparaissent toujours et lorsque j'archive une note, elle ne disparaît pas de l'écran du widget. complètement inutilisable maintenant.\"\n<!--/ir-theme-->",
+  "nicheSlug": "productivity",
+  "type": "app"
+}
