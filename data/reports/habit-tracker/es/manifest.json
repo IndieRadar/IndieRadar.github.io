@@ -31,23 +31,23 @@
       "number": 6
     },
     {
-      "id": "4a18d306-fc45-4455-802d-2d8ea1ef9561",
-      "name": "Habitify",
+      "id": "451af485-4e57-456a-b0bc-61d948f71749",
+      "name": "Habit Tracker - HabitKit",
       "number": 7
     },
     {
-      "id": "451af485-4e57-456a-b0bc-61d948f71749",
-      "name": "Habit Tracker - HabitKit",
+      "id": "4a18d306-fc45-4455-802d-2d8ea1ef9561",
+      "name": "Habitify",
       "number": 8
-    },
-    {
-      "id": "69ae0246-9ba1-4966-9558-2bbcda4ac1a4",
-      "name": "Habit Hunter",
-      "number": 9
     },
     {
       "id": "96cca22d-6ab9-4467-8d06-e5aa9c09af1d",
       "name": "Habit Tracker",
+      "number": 9
+    },
+    {
+      "id": "51f02bd9-18ae-46a1-a06b-cd89d20c2e80",
+      "name": "Habit Tracker - To-Do List",
       "number": 10
     },
     {
@@ -56,13 +56,13 @@
       "number": 11
     },
     {
-      "id": "e171c386-be10-4ba9-8c91-474f9a0c1ef2",
-      "name": "HabitTick",
+      "id": "aeaaacb4-60da-4bf8-9629-63c4c46b9c8f",
+      "name": "Habit",
       "number": 12
     },
     {
-      "id": "51f02bd9-18ae-46a1-a06b-cd89d20c2e80",
-      "name": "Habit Tracker - To-Do List",
+      "id": "e171c386-be10-4ba9-8c91-474f9a0c1ef2",
+      "name": "HabitTick",
       "number": 13
     },
     {
@@ -76,7 +76,7 @@
       "number": 15
     }
   ],
-  "generatedAt": "2026-12-07T22:10:26.364Z",
+  "generatedAt": "2026-12-08T22:10:45.849Z",
   "locale": "es",
   "nicheSlug": "habit-tracker"
 }

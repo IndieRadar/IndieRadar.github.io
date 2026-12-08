@@ -1,0 +1,10 @@
+{
+  "appId": "1a7f9a3a-1579-46ec-a929-6c9f944c50d9",
+  "appIndex": 10,
+  "appName": "Fit",
+  "generatedAt": "2026-12-08T22:11:11.095Z",
+  "locale": "fr",
+  "markdown": "# Fit · Fitness\n\nGénéré : 9 déc. 2026, 03:11\n\n## **Sommaire** {#toc}\n\n- [Bugs et stabilité](#theme-bugs_stability)\n\n\n## **Bugs et stabilité** {#theme-bugs_stability}\n\n<!--ir-theme:bugs_stability-->\n   **Bugs et stabilité.**\n      4 avis récents mentionnent bugs et stabilité.\n      Fenêtre d'avis : 5 août 2026 - 7 déc. 2026\n      **Pourquoi c'est important:** Les utilisateurs mentionnent des crashes ou de l'instabilité. À traiter comme actionnable seulement en cas de pic ou après une mise à jour ; sinon souvent du bruit de baseline.\n\n         **Exemples d'avis:**\n            1. _Lee Hefner_, 7 déc. 2026, 1/5: \"Bien que l'application fonctionne généralement et que je l'utilise depuis des années, j'ai récemment rencontré davantage de problèmes de fiabilité. Il a toujours eu un problème en ce sens qu'il pouvait déduire des minutes et des pas d'un entraînement quotidien. Parfois, cela peut durer juste une minute ou deux, d'autres fois, tout mon dernier entraînement où 15 minutes sont supprimées et des milliers de pas. Mais maintenant, j'ai des problèmes avec même le suivi. Ce matin, j'ai fait une marche rapide pendant 20 minutes et mon Fitbit a bien suivi, 0 sur cette application, donc je l'ai supprimé. Fait.\"\n            2. _Simon_, 5 août 2026, 1/5: \"cassé af. l'écran entier continue de se charger pour toujours lorsque l'application n'a pas d'Internet, même si je sais exactement ce qu'elle devrait me montrer, mais c'est tout simplement INUTILISABLE si elle n'a pas d'accès Internet 24h/24 et 7j/7.\"\n            3. _PAVAN KUMAR_, 3 déc. 2026, 3/5: \"il semble qu'il y ait un bug dans cette version, le nombre de pas ne se synchronise pas automatiquement\"\n<!--/ir-theme-->",
+  "nicheSlug": "fitness",
+  "type": "app"
+}

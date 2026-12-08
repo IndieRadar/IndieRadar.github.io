@@ -1,0 +1,10 @@
+{
+  "appId": "1a7f9a3a-1579-46ec-a929-6c9f944c50d9",
+  "appIndex": 10,
+  "appName": "Fit",
+  "generatedAt": "2026-12-08T22:11:11.078Z",
+  "locale": "de",
+  "markdown": "# Fit · Fitness\n\nErstellt: 09.12.2026, 03:11\n\n## **Inhalt** {#toc}\n\n- [Bugs und Stabilität](#theme-bugs_stability)\n\n\n## **Bugs und Stabilität** {#theme-bugs_stability}\n\n<!--ir-theme:bugs_stability-->\n   **Bugs und Stabilität.**\n      4 aktuelle Review(s) erwähnen bugs und stabilität.\n      Review-Fenster: 05.08.2026 - 07.12.2026\n      **Warum das zählt:** Nutzer erwähnen Crashes oder Instabilität. Nur bei Volume-Spike oder nach einem Update als actionable werten; sonst oft Baseline-Rauschen.\n\n         **Review-Beispiele:**\n            1. _Lee Hefner_, 07.12.2026, 1/5: \"Obwohl die App im Allgemeinen funktioniert und ich sie schon seit Jahren verwende, habe ich in letzter Zeit mehr Probleme mit ihrer Zuverlässigkeit festgestellt. Es gab schon immer das Problem, dass Minuten und Schritte vom täglichen Training abgezogen wurden. Manchmal kann es nur ein oder zwei Minuten sein, manchmal mein gesamtes letztes Training, bei dem 15 Minuten und Tausende von Schritten wegfallen. Aber jetzt habe ich sogar Probleme mit der Nachverfolgung. Heute Morgen habe ich 20 Minuten lang einen flotten Spaziergang gemacht, den mein Fitbit gut verfolgt hat, 0 in dieser App, also habe ich ihn gelöscht. Erledigt.\"\n            2. _Simon_, 05.08.2026, 1/5: \"gebrochenes Af. Der gesamte Bildschirm wird ewig geladen, wenn die App keine Internetverbindung hat, obwohl ich genau weiß, was sie mir anzeigen soll, aber sie ist einfach UNBENUTZBAR, wenn sie nicht rund um die Uhr über einen Internetzugang verfügt\"\n            3. _PAVAN KUMAR_, 03.12.2026, 3/5: \"In dieser Version scheint ein Fehler aufgetreten zu sein. Die Anzahl der Schritte wird nicht automatisch synchronisiert\"\n<!--/ir-theme-->",
+  "nicheSlug": "fitness",
+  "type": "app"
+}
