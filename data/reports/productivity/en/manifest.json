@@ -1,13 +1,13 @@
 {
   "apps": [
     {
-      "id": "92cd5e1a-c78f-43c8-9f08-de608c1abca5",
-      "name": "Notion: notes, tasks, AI",
+      "id": "9057fbf2-bd9d-47b0-8248-24123e49f911",
+      "name": "Forest",
       "number": 1
     },
     {
-      "id": "9057fbf2-bd9d-47b0-8248-24123e49f911",
-      "name": "Forest",
+      "id": "92cd5e1a-c78f-43c8-9f08-de608c1abca5",
+      "name": "Notion: notes, tasks, AI",
       "number": 2
     },
     {
@@ -41,13 +41,13 @@
       "number": 8
     },
     {
-      "id": "f85ec70d-3d67-4b16-82cb-e814b555a985",
-      "name": "Evernote",
+      "id": "860d47e3-91fb-41a2-a762-b6785b207899",
+      "name": "Finch",
       "number": 9
     },
     {
-      "id": "78841fea-5e55-4bee-aeae-6eb57b7dab5b",
-      "name": "Collabora Office",
+      "id": "f85ec70d-3d67-4b16-82cb-e814b555a985",
+      "name": "Evernote",
       "number": 10
     },
     {
@@ -56,27 +56,27 @@
       "number": 11
     },
     {
+      "id": "78841fea-5e55-4bee-aeae-6eb57b7dab5b",
+      "name": "Collabora Office",
+      "number": 12
+    },
+    {
       "id": "2b82702e-5f81-4570-894a-bba00a55324a",
       "name": "Focustown",
-      "number": 12
+      "number": 13
     },
     {
       "id": "8596bf2f-9154-492e-b233-80cab536717b",
       "name": "Notion",
-      "number": 13
+      "number": 14
     },
     {
       "id": "030fd7c6-cc95-44b3-b820-e56ac58d06fc",
       "name": "Google Keep - Notes and lists",
-      "number": 14
-    },
-    {
-      "id": "5d01d46f-1645-42d4-9c21-4f7e747a663b",
-      "name": "Structured - Daily Planner",
       "number": 15
     }
   ],
-  "generatedAt": "2026-12-12T22:11:02.976Z",
+  "generatedAt": "2026-12-13T22:10:05.354Z",
   "locale": "en",
   "nicheSlug": "productivity"
 }
