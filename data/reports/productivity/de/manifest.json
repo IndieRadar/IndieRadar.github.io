@@ -41,13 +41,13 @@
       "number": 8
     },
     {
-      "id": "860d47e3-91fb-41a2-a762-b6785b207899",
-      "name": "Finch",
+      "id": "78841fea-5e55-4bee-aeae-6eb57b7dab5b",
+      "name": "Collabora Office",
       "number": 9
     },
     {
-      "id": "f85ec70d-3d67-4b16-82cb-e814b555a985",
-      "name": "Evernote",
+      "id": "860d47e3-91fb-41a2-a762-b6785b207899",
+      "name": "Finch",
       "number": 10
     },
     {
@@ -56,27 +56,27 @@
       "number": 11
     },
     {
-      "id": "78841fea-5e55-4bee-aeae-6eb57b7dab5b",
-      "name": "Collabora Office",
-      "number": 12
-    },
-    {
       "id": "2b82702e-5f81-4570-894a-bba00a55324a",
       "name": "Focustown",
-      "number": 13
+      "number": 12
     },
     {
       "id": "8596bf2f-9154-492e-b233-80cab536717b",
       "name": "Notion",
+      "number": 13
+    },
+    {
+      "id": "f85ec70d-3d67-4b16-82cb-e814b555a985",
+      "name": "Evernote",
       "number": 14
     },
     {
-      "id": "030fd7c6-cc95-44b3-b820-e56ac58d06fc",
-      "name": "Google Keep - Notes and lists",
+      "id": "7aff8885-ef08-42aa-80c6-ccfb2a186b8b",
+      "name": "Google Calendar",
       "number": 15
     }
   ],
-  "generatedAt": "2026-12-13T22:10:04.607Z",
+  "generatedAt": "2026-12-14T22:10:14.670Z",
   "locale": "de",
   "nicheSlug": "productivity"
 }
