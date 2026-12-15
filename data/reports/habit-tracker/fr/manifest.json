@@ -41,8 +41,8 @@
       "number": 8
     },
     {
-      "id": "03787cfb-7721-4edf-a4a4-69d16dd31297",
-      "name": "Daily Planner routine",
+      "id": "96cca22d-6ab9-4467-8d06-e5aa9c09af1d",
+      "name": "Habit Tracker",
       "number": 9
     },
     {
@@ -51,18 +51,18 @@
       "number": 10
     },
     {
-      "id": "51f02bd9-18ae-46a1-a06b-cd89d20c2e80",
-      "name": "Habit Tracker - To-Do List",
-      "number": 11
-    },
-    {
       "id": "a871684c-de17-4231-b571-53c71c488fa0",
       "name": "Atoms - from Atomic Habits",
-      "number": 12
+      "number": 11
     },
     {
       "id": "aeaaacb4-60da-4bf8-9629-63c4c46b9c8f",
       "name": "Habit",
+      "number": 12
+    },
+    {
+      "id": "51f02bd9-18ae-46a1-a06b-cd89d20c2e80",
+      "name": "Habit Tracker - To-Do List",
       "number": 13
     },
     {
@@ -76,7 +76,7 @@
       "number": 15
     }
   ],
-  "generatedAt": "2026-12-14T22:10:39.269Z",
+  "generatedAt": "2026-12-15T22:10:10.583Z",
   "locale": "fr",
   "nicheSlug": "habit-tracker"
 }

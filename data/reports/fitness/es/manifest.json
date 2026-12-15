@@ -1,28 +1,28 @@
 {
   "apps": [
     {
-      "id": "4ce7c4dc-9a75-4d08-89ce-a2a5e6f3354f",
-      "name": "MyFitnessPal",
+      "id": "8c96733f-429a-4412-8617-dfce9931e307",
+      "name": "MyFitnessPal: Calorie Counter",
       "number": 1
-    },
-    {
-      "id": "bf75d4b3-8d0c-4001-9f0a-1599d0bc3118",
-      "name": "Planet Fitness",
-      "number": 2
     },
     {
       "id": "4f1dabc5-33df-4817-bf86-4058354f815c",
       "name": "Strong Workout Tracker",
-      "number": 3
+      "number": 2
     },
     {
       "id": "2e528026-bdf2-4d3e-afec-52db78d70ce3",
       "name": "Apple Fitness",
-      "number": 4
+      "number": 3
     },
     {
       "id": "1cefd6c1-e54a-4970-b56f-5e56b5e90ddd",
       "name": "BetterMe",
+      "number": 4
+    },
+    {
+      "id": "bf75d4b3-8d0c-4001-9f0a-1599d0bc3118",
+      "name": "Planet Fitness",
       "number": 5
     },
     {
@@ -71,12 +71,12 @@
       "number": 14
     },
     {
-      "id": "023f9fd5-f137-4e97-b594-58c8d4992915",
-      "name": "Peloton - Fitness & Workouts",
+      "id": "b2dd02be-185c-4672-8e39-ef1e7df86286",
+      "name": "Freeletics: Fitness Workouts",
       "number": 15
     }
   ],
-  "generatedAt": "2026-12-14T22:10:50.170Z",
+  "generatedAt": "2026-12-15T22:10:21.315Z",
   "locale": "es",
   "nicheSlug": "fitness"
 }
