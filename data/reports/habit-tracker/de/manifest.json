@@ -6,18 +6,18 @@
       "number": 1
     },
     {
-      "id": "860d47e3-91fb-41a2-a762-b6785b207899",
-      "name": "Finch",
-      "number": 2
-    },
-    {
       "id": "5ee51211-f93a-432b-b2c2-2e050746c7d7",
       "name": "Habitica",
-      "number": 3
+      "number": 2
     },
     {
       "id": "aa7680a1-b563-4bc6-b174-e189a7eb830c",
       "name": "Habit Tracker - Habit Diary",
+      "number": 3
+    },
+    {
+      "id": "860d47e3-91fb-41a2-a762-b6785b207899",
+      "name": "Finch",
       "number": 4
     },
     {
@@ -36,17 +36,17 @@
       "number": 7
     },
     {
-      "id": "4a18d306-fc45-4455-802d-2d8ea1ef9561",
-      "name": "Habitify",
+      "id": "661356d0-48a9-4d04-a931-ac2e9e6d3cb0",
+      "name": "Habitify: Habit Tracker",
       "number": 8
     },
     {
-      "id": "96cca22d-6ab9-4467-8d06-e5aa9c09af1d",
-      "name": "Habit Tracker",
+      "id": "03787cfb-7721-4edf-a4a4-69d16dd31297",
+      "name": "Daily Planner routine",
       "number": 9
     },
     {
-      "id": "e171c386-be10-4ba9-8c91-474f9a0c1ef2",
+      "id": "c4d4453b-9885-4583-9841-232133f49fdf",
       "name": "HabitTick",
       "number": 10
     },
@@ -76,7 +76,7 @@
       "number": 15
     }
   ],
-  "generatedAt": "2026-12-15T22:10:09.955Z",
+  "generatedAt": "2026-12-16T22:09:42.447Z",
   "locale": "de",
   "nicheSlug": "habit-tracker"
 }

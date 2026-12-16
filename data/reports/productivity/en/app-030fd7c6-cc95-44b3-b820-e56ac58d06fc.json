@@ -1,0 +1,10 @@
+{
+  "appId": "030fd7c6-cc95-44b3-b820-e56ac58d06fc",
+  "appIndex": 15,
+  "appName": "Google Keep - Notes and lists",
+  "generatedAt": "2026-12-16T22:09:20.674Z",
+  "locale": "en",
+  "markdown": "# Google Keep - Notes and lists · Productivity\n\nGenerated: Dec 17, 2026, 3:09 AM\n\n## **Contents** {#toc}\n\n- [Bugs and stability](#theme-bugs_stability)\n\n\n## **Bugs and stability** {#theme-bugs_stability}\n\n<!--ir-theme:bugs_stability-->\n   **Bugs and stability.**\n      3 recent review(s) mention bugs and stability.\n      Review window: Jul 19, 2026 - Dec 15, 2026\n      **Why it matters:** Users mention crashes or instability. Treat as actionable only when volume spikes or follows an update; otherwise it is often baseline noise.\n\n         **Review examples:**\n            1. _George Egglezos_, Dec 15, 2026, 1/5: \"The last 1 week it freezes and crashes every single time I open it. I cleared cache, still the same.\"\n            2. _Rachel Albanese_, Dec 14, 2026, 1/5: \"constantly crashing won't load my notes either. cleared cache, same issues\"\n            3. _some dude_, Dec 14, 2026, 1/5: \"Ever since the last update a week ago keep has become absolutely useless. After opening it freezes and crashes. I cannot get to any notes I've made in the app. Complete lack of support for the issue. Doing everything suggested online has not resolved the matter.\"\n<!--/ir-theme-->",
+  "nicheSlug": "productivity",
+  "type": "app"
+}
