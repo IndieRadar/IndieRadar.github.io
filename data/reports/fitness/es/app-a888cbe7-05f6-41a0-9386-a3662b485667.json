@@ -1,0 +1,10 @@
+{
+  "appId": "a888cbe7-05f6-41a0-9386-a3662b485667",
+  "appIndex": 15,
+  "appName": "Mi Fitness (Xiaomi Wear)",
+  "generatedAt": "2026-12-17T22:09:56.396Z",
+  "locale": "es",
+  "markdown": "# Mi Fitness (Xiaomi Wear) · Fitness\n\nGenerado: 18 dic 2026, 3:10\n\n## **Contenido** {#toc}\n\n- [Errores y estabilidad](#theme-bugs_stability)\n\n\n## **Errores y estabilidad** {#theme-bugs_stability}\n\n<!--ir-theme:bugs_stability-->\n   **Errores y estabilidad.**\n      3 reseñas recientes mencionan errores y estabilidad.\n      Ventana de reseñas: 17 jul 2026 - 16 dic 2026\n      **Por qué importa:** Los usuarios mencionan crashes o inestabilidad. Trátalo como accionable solo si el volumen sube o sigue a una update; si no, suele ser ruido baseline.\n\n         **Ejemplos de reseñas:**\n            1. _mahpee takoda_, 29 nov 2026, 1/5: \"La versión con errores no puede soportar Android 9. Baje a 3.59 y finalmente no habrá mensajes de error y mucho menos consumo de batería.\"\n            2. _Ariel Brnssn_, 2 ago 2026, 1/5: \"Tiene algunos bug la app. No deja poner fotos en las caratulas\"\n            3. _Chris 1414_, 16 dic 2026, 2/5: \"Intento iniciar sesión en la cuenta Xiaomi. cuando hago clic en iniciar sesión. ahora se congela\"\n<!--/ir-theme-->",
+  "nicheSlug": "fitness",
+  "type": "app"
+}

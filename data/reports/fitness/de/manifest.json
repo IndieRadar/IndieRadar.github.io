@@ -16,7 +16,7 @@
       "number": 3
     },
     {
-      "id": "f8c29b62-f532-44ab-83d4-e18b0a068720",
+      "id": "4ce7c4dc-9a75-4d08-89ce-a2a5e6f3354f",
       "name": "MyFitnessPal",
       "number": 4
     },
@@ -71,12 +71,12 @@
       "number": 14
     },
     {
-      "id": "ca75a299-5e09-454f-8d85-71d4fe5e6752",
-      "name": "Run Tracker",
+      "id": "a888cbe7-05f6-41a0-9386-a3662b485667",
+      "name": "Mi Fitness (Xiaomi Wear)",
       "number": 15
     }
   ],
-  "generatedAt": "2026-12-16T22:09:53.274Z",
+  "generatedAt": "2026-12-17T22:09:57.811Z",
   "locale": "de",
   "nicheSlug": "fitness"
 }
