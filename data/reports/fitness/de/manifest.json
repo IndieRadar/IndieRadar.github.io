@@ -31,17 +31,17 @@
       "number": 6
     },
     {
-      "id": "bf75d4b3-8d0c-4001-9f0a-1599d0bc3118",
-      "name": "Planet Fitness",
+      "id": "1fccbb2a-b7fe-485d-ac5e-1afb8eeffc6d",
+      "name": "Fitness App",
       "number": 7
     },
     {
-      "id": "1fccbb2a-b7fe-485d-ac5e-1afb8eeffc6d",
-      "name": "Fitness App",
+      "id": "a2725937-a3c5-4911-9c9c-d1b18164b6d0",
+      "name": "Planet Fitness",
       "number": 8
     },
     {
-      "id": "a2725937-a3c5-4911-9c9c-d1b18164b6d0",
+      "id": "bf75d4b3-8d0c-4001-9f0a-1599d0bc3118",
       "name": "Planet Fitness",
       "number": 9
     },
@@ -76,7 +76,7 @@
       "number": 15
     }
   ],
-  "generatedAt": "2026-12-19T22:10:36.100Z",
+  "generatedAt": "2026-12-20T22:09:31.474Z",
   "locale": "de",
   "nicheSlug": "fitness"
 }
