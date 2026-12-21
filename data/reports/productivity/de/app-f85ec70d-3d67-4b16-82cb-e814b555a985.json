@@ -1,0 +1,10 @@
+{
+  "appId": "f85ec70d-3d67-4b16-82cb-e814b555a985",
+  "appIndex": 13,
+  "appName": "Evernote",
+  "generatedAt": "2026-12-21T22:09:00.652Z",
+  "locale": "de",
+  "markdown": "# Evernote · Produktivität\n\nErstellt: 22.12.2026, 03:09\n\n## **Inhalt** {#toc}\n\n- [Bugs und Stabilität](#theme-bugs_stability)\n\n\n## **Bugs und Stabilität** {#theme-bugs_stability}\n\n<!--ir-theme:bugs_stability-->\n   **Bugs und Stabilität.**\n      4 aktuelle Review(s) erwähnen bugs und stabilität.\n      Review-Fenster: 02.08.2026 - 17.12.2026\n      **Warum das zählt:** Nutzer erwähnen Crashes oder Instabilität. Nur bei Volume-Spike oder nach einem Update als actionable werten; sonst oft Baseline-Rauschen.\n\n         **Review-Beispiele:**\n            1. _Kalock Loo_, 17.12.2026, 1/5: \"Die App stürzt auf meinem Telefon (Google Pixel Pro 10 Fold) ständig ab, ich kann sie überhaupt nicht verwenden\"\n            2. _Ashu Shahi_, 17.12.2026, 1/5: \"tote App, buchstäblich unbrauchbar.\"\n            3. _Computer Noise_, 12.12.2026, 1/5: \"💰 Seit 2012 singe ich Lobeshymnen, 5-Sterne-Bewertungen und alles. Habe bereitwillig 140 US-Dollar für eine NOTIZEN-App für NOTIZEN MACHEN ausgegeben. Sie sind nett genug, um eine Einstellung zum Deaktivieren der KI-Aufblähungsfunktionen zu haben, aber nicht so nett, das Abonnement als letztes Todesröcheln auf 250 US-Dollar zu erhöhen. Auch nach der Deinstallation und der Trennung der Verbindung zur Migration auf die kostenlose Stufe fügen sie immer wieder alte Geräte irgendwie wieder hinzu. Sie verfolgen also immer noch mein Telefon. Cool. Durch die Deinstallation wurden auch RAM-Probleme des Telefons, die zum Absturz anderer Apps führten, vollständig behoben.\"\n<!--/ir-theme-->",
+  "nicheSlug": "productivity",
+  "type": "app"
+}

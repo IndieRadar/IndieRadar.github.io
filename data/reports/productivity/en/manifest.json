@@ -6,13 +6,13 @@
       "number": 1
     },
     {
-      "id": "92cd5e1a-c78f-43c8-9f08-de608c1abca5",
-      "name": "Notion: notes, tasks, AI",
+      "id": "32a379c1-4381-4f2b-8f45-b25826d980a2",
+      "name": "Opal",
       "number": 2
     },
     {
-      "id": "32a379c1-4381-4f2b-8f45-b25826d980a2",
-      "name": "Opal",
+      "id": "92cd5e1a-c78f-43c8-9f08-de608c1abca5",
+      "name": "Notion: notes, tasks, AI",
       "number": 3
     },
     {
@@ -61,8 +61,8 @@
       "number": 12
     },
     {
-      "id": "79d34f9b-89c4-455d-8305-7c1899f559fa",
-      "name": "Evernote - Organizer notatek",
+      "id": "f85ec70d-3d67-4b16-82cb-e814b555a985",
+      "name": "Evernote",
       "number": 13
     },
     {
@@ -76,7 +76,7 @@
       "number": 15
     }
   ],
-  "generatedAt": "2026-12-20T22:09:03.527Z",
+  "generatedAt": "2026-12-21T22:09:00.901Z",
   "locale": "en",
   "nicheSlug": "productivity"
 }
