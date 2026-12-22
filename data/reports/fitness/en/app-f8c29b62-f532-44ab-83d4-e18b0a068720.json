@@ -1,0 +1,10 @@
+{
+  "appId": "f8c29b62-f532-44ab-83d4-e18b0a068720",
+  "appIndex": 4,
+  "appName": "MyFitnessPal",
+  "generatedAt": "2026-12-22T22:10:00.301Z",
+  "locale": "en",
+  "markdown": "# MyFitnessPal · Fitness\n\nGenerated: Dec 23, 2026, 3:10 AM\n\n## **Contents** {#toc}\n\n- [Bugs and stability](#theme-bugs_stability)\n\n\n## **Bugs and stability** {#theme-bugs_stability}\n\n<!--ir-theme:bugs_stability-->\n   **Bugs and stability.**\n      6 recent review(s) mention bugs and stability.\n      Review window: Sep 20, 2026 - Dec 18, 2026\n      **Why it matters:** Users mention crashes or instability. Treat as actionable only when volume spikes or follows an update; otherwise it is often baseline noise.\n\n         **Review examples:**\n            1. _N1442……_, Dec 17, 2026, 1/5: \"Please fire your development team and hire someone competent. The app is a broken mess and can’t even keep the user logged in. Just a constant headache to use.\"\n            2. _Santosthereviewman_, Dec 16, 2026, 1/5: \"iPad user experience is terrible and glitchy. Full screen adds make the displayed diary entries extend beyond the screen. Very sloppy software\"\n            3. _Neilw1972_, Dec 13, 2026, 1/5: \"For the past few days my profile has disappeared on the app. I can’t change anything or find friends etc. why do you seem to want users to leave as the changes have made it so much worse than it used to be. It’s becoming unusable\"\n<!--/ir-theme-->",
+  "nicheSlug": "fitness",
+  "type": "app"
+}

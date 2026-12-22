@@ -16,8 +16,8 @@
       "number": 3
     },
     {
-      "id": "2e528026-bdf2-4d3e-afec-52db78d70ce3",
-      "name": "Apple Fitness",
+      "id": "f8c29b62-f532-44ab-83d4-e18b0a068720",
+      "name": "MyFitnessPal",
       "number": 4
     },
     {
@@ -26,57 +26,57 @@
       "number": 5
     },
     {
+      "id": "2e528026-bdf2-4d3e-afec-52db78d70ce3",
+      "name": "Apple Fitness",
+      "number": 6
+    },
+    {
       "id": "1fccbb2a-b7fe-485d-ac5e-1afb8eeffc6d",
       "name": "Fitness App",
-      "number": 6
+      "number": 7
     },
     {
       "id": "a2725937-a3c5-4911-9c9c-d1b18164b6d0",
       "name": "Planet Fitness",
-      "number": 7
+      "number": 8
     },
     {
       "id": "8acfa937-07d3-455d-9429-e93cc6d70462",
       "name": "Fitness App",
-      "number": 8
+      "number": 9
     },
     {
       "id": "bf75d4b3-8d0c-4001-9f0a-1599d0bc3118",
       "name": "Planet Fitness",
-      "number": 9
+      "number": 10
     },
     {
       "id": "4b4b7caa-9e5d-4a09-a6a6-0fc03a3bc4f6",
       "name": "Mi Fitness (Xiaomi Wear Lite)",
-      "number": 10
+      "number": 11
     },
     {
       "id": "7f9c5dc6-8d9f-4a03-b79b-069e8e410b0f",
       "name": "Google Health (Fitbit)",
-      "number": 11
+      "number": 12
     },
     {
       "id": "a0425fa9-6104-4ecf-8b16-040f14ef909a",
       "name": "Nike",
-      "number": 12
+      "number": 13
     },
     {
       "id": "b2dd02be-185c-4672-8e39-ef1e7df86286",
       "name": "Freeletics: Fitness Workouts",
-      "number": 13
+      "number": 14
     },
     {
       "id": "add014ae-d385-4bc9-bca7-f84f6acb8bd8",
       "name": "Fitbod: Workout & Gym Planner",
-      "number": 14
-    },
-    {
-      "id": "38c365ea-e372-45d2-aea3-bee499f9f638",
-      "name": "Hevy",
       "number": 15
     }
   ],
-  "generatedAt": "2026-12-21T22:09:35.099Z",
+  "generatedAt": "2026-12-22T22:10:06.572Z",
   "locale": "es",
   "nicheSlug": "fitness"
 }

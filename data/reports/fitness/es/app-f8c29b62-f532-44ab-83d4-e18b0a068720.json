@@ -1,0 +1,10 @@
+{
+  "appId": "f8c29b62-f532-44ab-83d4-e18b0a068720",
+  "appIndex": 4,
+  "appName": "MyFitnessPal",
+  "generatedAt": "2026-12-22T22:10:06.572Z",
+  "locale": "es",
+  "markdown": "# MyFitnessPal · Fitness\n\nGenerado: 23 dic 2026, 3:10\n\n## **Contenido** {#toc}\n\n- [Errores y estabilidad](#theme-bugs_stability)\n\n\n## **Errores y estabilidad** {#theme-bugs_stability}\n\n<!--ir-theme:bugs_stability-->\n   **Errores y estabilidad.**\n      6 reseñas recientes mencionan errores y estabilidad.\n      Ventana de reseñas: 20 sept 2026 - 18 dic 2026\n      **Por qué importa:** Los usuarios mencionan crashes o inestabilidad. Trátalo como accionable solo si el volumen sube o sigue a una update; si no, suele ser ruido baseline.\n\n         **Ejemplos de reseñas:**\n            1. _N1442……_, 17 dic 2026, 1/5: \"Despida a su equipo de desarrollo y contrate a alguien competente. La aplicación es un desastre y ni siquiera puede mantener al usuario conectado. Usarla es solo un dolor de cabeza constante.\"\n            2. _Santosthereviewman_, 16 dic 2026, 1/5: \"La experiencia de usuario del iPad es terrible y con fallas. Las adiciones en pantalla completa hacen que las entradas del diario mostradas se extiendan más allá de la pantalla. Software muy descuidado\"\n            3. _Neilw1972_, 13 dic 2026, 1/5: \"Desde hace unos días mi perfil ha desaparecido de la aplicación. No puedo cambiar nada ni encontrar amigos, etc. ¿Por qué parece que quieres que los usuarios se vayan si los cambios lo han hecho mucho peor de lo que solía ser? Se esta volviendo inservible\"\n<!--/ir-theme-->",
+  "nicheSlug": "fitness",
+  "type": "app"
+}
