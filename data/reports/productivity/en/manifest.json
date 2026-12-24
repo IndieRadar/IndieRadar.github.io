@@ -61,22 +61,22 @@
       "number": 12
     },
     {
-      "id": "79d34f9b-89c4-455d-8305-7c1899f559fa",
-      "name": "Evernote - Organizer notatek",
+      "id": "03787cfb-7721-4edf-a4a4-69d16dd31297",
+      "name": "Daily Planner routine",
       "number": 13
+    },
+    {
+      "id": "f85ec70d-3d67-4b16-82cb-e814b555a985",
+      "name": "Evernote",
+      "number": 14
     },
     {
       "id": "7aff8885-ef08-42aa-80c6-ccfb2a186b8b",
       "name": "Google Calendar",
-      "number": 14
-    },
-    {
-      "id": "030fd7c6-cc95-44b3-b820-e56ac58d06fc",
-      "name": "Google Keep - Notes and lists",
       "number": 15
     }
   ],
-  "generatedAt": "2026-12-23T22:09:47.756Z",
+  "generatedAt": "2026-12-24T22:09:59.255Z",
   "locale": "en",
   "nicheSlug": "productivity"
 }
