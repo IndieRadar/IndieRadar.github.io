@@ -11,13 +11,13 @@
       "number": 2
     },
     {
-      "id": "1cefd6c1-e54a-4970-b56f-5e56b5e90ddd",
-      "name": "BetterMe",
+      "id": "2e528026-bdf2-4d3e-afec-52db78d70ce3",
+      "name": "Apple Fitness",
       "number": 3
     },
     {
-      "id": "f8c29b62-f532-44ab-83d4-e18b0a068720",
-      "name": "MyFitnessPal",
+      "id": "1cefd6c1-e54a-4970-b56f-5e56b5e90ddd",
+      "name": "BetterMe",
       "number": 4
     },
     {
@@ -26,13 +26,13 @@
       "number": 5
     },
     {
-      "id": "2e528026-bdf2-4d3e-afec-52db78d70ce3",
-      "name": "Apple Fitness",
+      "id": "1fccbb2a-b7fe-485d-ac5e-1afb8eeffc6d",
+      "name": "Fitness App",
       "number": 6
     },
     {
-      "id": "1fccbb2a-b7fe-485d-ac5e-1afb8eeffc6d",
-      "name": "Fitness App",
+      "id": "3e6691ef-aefe-41ab-a549-91fecdc232c7",
+      "name": "Samsung Health",
       "number": 7
     },
     {
@@ -76,7 +76,7 @@
       "number": 15
     }
   ],
-  "generatedAt": "2026-12-24T22:10:29.574Z",
+  "generatedAt": "2026-12-25T22:11:16.137Z",
   "locale": "ru",
   "nicheSlug": "fitness"
 }

@@ -36,12 +36,12 @@
       "number": 7
     },
     {
-      "id": "03787cfb-7721-4edf-a4a4-69d16dd31297",
-      "name": "Daily Planner routine",
+      "id": "96cca22d-6ab9-4467-8d06-e5aa9c09af1d",
+      "name": "Habit Tracker",
       "number": 8
     },
     {
-      "id": "c4d4453b-9885-4583-9841-232133f49fdf",
+      "id": "e171c386-be10-4ba9-8c91-474f9a0c1ef2",
       "name": "HabitTick",
       "number": 9
     },
@@ -66,8 +66,8 @@
       "number": 13
     },
     {
-      "id": "8efd6ee0-a571-4011-9109-fbe9976fcd9a",
-      "name": "Kubbo: Habit Tracker & Streak",
+      "id": "942894f8-b11a-482b-9621-14c2236a0d9e",
+      "name": "Kubbo",
       "number": 14
     },
     {
@@ -76,7 +76,7 @@
       "number": 15
     }
   ],
-  "generatedAt": "2026-12-24T22:10:19.004Z",
+  "generatedAt": "2026-12-25T22:11:03.702Z",
   "locale": "es",
   "nicheSlug": "habit-tracker"
 }

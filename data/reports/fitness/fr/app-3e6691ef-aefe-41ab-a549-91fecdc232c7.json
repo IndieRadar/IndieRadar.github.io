@@ -1,0 +1,10 @@
+{
+  "appId": "3e6691ef-aefe-41ab-a549-91fecdc232c7",
+  "appIndex": 7,
+  "appName": "Samsung Health",
+  "generatedAt": "2026-12-25T22:11:26.723Z",
+  "locale": "fr",
+  "markdown": "# Samsung Health · Fitness\n\nGénéré : 26 déc. 2026, 03:11\n\n## **Sommaire** {#toc}\n\n- [Bugs et stabilité](#theme-bugs_stability)\n\n\n## **Bugs et stabilité** {#theme-bugs_stability}\n\n<!--ir-theme:bugs_stability-->\n   **Bugs et stabilité.**\n      4 avis récents mentionnent bugs et stabilité.\n      Fenêtre d'avis : 24 juil. 2026 - 24 déc. 2026\n      **Pourquoi c'est important:** Les utilisateurs mentionnent des crashes ou de l'instabilité. À traiter comme actionnable seulement en cas de pic ou après une mise à jour ; sinon souvent du bruit de baseline.\n\n         **Exemples d'avis:**\n            1. _Ted s_, 24 déc. 2026, 1/5: \"Après la mise à jour aujourd'hui, l'application continue de planter dès que je l'ouvre sur la version 7.2.9.001. Ce qui est étrange, c'est que lorsque j'appuie et maintiens l'icône pour ouvrir la section d'informations, je remarque que la version est différente de la 7.1.4.003 que je vois répertoriée dans le Google Play Store. Une idée ?\"\n            2. _Robynee' Zackery-Toler_, 24 déc. 2026, 1/5: \"Suivi du sommeil....👎🏼 Depuis quelques mois, mon tracker de sommeil sur mon ancienne montre Galaxy affichait des temps de sommeil très incorrects ! Je pensais que c'était parce que ma montre avait 3 ans, alors j'en ai acheté une nouvelle... Galaxy 9. Et j'ai TOUJOURS le même problème ! J'ai désinstallé et réinstallé l'application Santé, je vais donc voir comment elle mesure mon sommeil ce soir... peu importe ce que le développeur a fait, il doit ARRÊTER ! Le tracker de sommeil fonctionnait BIEN jusqu'à ce que quiconque s'en occupe ! 🤬🤬🤬🤬🤬\"\n            3. _Paul Oliver_, 24 déc. 2026, 1/5: \"Comment se fait-il qu'à chaque fois que je commençais l'entraînement, il y ait un problème et que l'entraînement n'ait pas commencé ? aussi pourquoi, en mode course, mes calories ont diminué plus rapidement que lorsque je courais ? est-ce un bug ?\"\n<!--/ir-theme-->",
+  "nicheSlug": "fitness",
+  "type": "app"
+}

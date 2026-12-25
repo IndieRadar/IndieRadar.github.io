@@ -1,0 +1,10 @@
+{
+  "appId": "96cca22d-6ab9-4467-8d06-e5aa9c09af1d",
+  "appIndex": 14,
+  "appName": "Habit Tracker",
+  "generatedAt": "2026-12-25T22:10:47.798Z",
+  "locale": "de",
+  "markdown": "# Habit Tracker · Produktivität\n\nErstellt: 26.12.2026, 03:10\n\n## **Inhalt** {#toc}\n\n- [Bugs und Stabilität](#theme-bugs_stability)\n\n\n## **Bugs und Stabilität** {#theme-bugs_stability}\n\n<!--ir-theme:bugs_stability-->\n   **Bugs und Stabilität.**\n      4 aktuelle Review(s) erwähnen bugs und stabilität.\n      Review-Fenster: 15.11.2026 - 22.12.2026\n      **Warum das zählt:** Nutzer erwähnen Crashes oder Instabilität. Nur bei Volume-Spike oder nach einem Update als actionable werten; sonst oft Baseline-Rauschen.\n\n         **Review-Beispiele:**\n            1. _ItsMathou_, 15.11.2026, 1/5: \"Ich liebe die App schon so lange. Vor einigen Versionen stürzten sie jedes Mal ab, wenn ich versuchte, sie zu öffnen, und wurden unbrauchbar. Ich bin total enttäuscht, weil ich keinen Zugriff mehr auf meine Fortschritte habe. Lieber Entwickler, schauen Sie sich Ihre Protokolle an und beheben Sie das Problem.\"\n            2. _AryaM1399_, 22.12.2026, 4/5: \"Meine geteilte Funktion bringt die App immer wieder zum Absturz. Muss auf jeden Fall behoben werden. Aber tolle App!\"\n            3. _kate473_, 24.11.2026, 4/5: \"Es gibt zu viele Fehler und es treten immer verschiedene Probleme gleichzeitig auf. Die Funktion „Gemeinsam einchecken“ führt immer wieder zu diversen Problemen. Wenn Sie es löschen und erneut herunterladen, wird alles automatisch beendet und es entsteht die Gewohnheit, „zusammen einzuchecken“, was sehr mühsam ist. Die App selbst ist sehr gut und das Design ist auch sehr gut und vernünftig, aber es gibt zu viele kleine Probleme, die das Benutzererlebnis stark beeinträchtigen!\"\n<!--/ir-theme-->",
+  "nicheSlug": "productivity",
+  "type": "app"
+}
