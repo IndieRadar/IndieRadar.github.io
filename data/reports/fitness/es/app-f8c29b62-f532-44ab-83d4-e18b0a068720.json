@@ -1,0 +1,10 @@
+{
+  "appId": "f8c29b62-f532-44ab-83d4-e18b0a068720",
+  "appIndex": 6,
+  "appName": "MyFitnessPal",
+  "generatedAt": "2026-12-27T22:10:27.133Z",
+  "locale": "es",
+  "markdown": "# MyFitnessPal · Fitness\n\nGenerado: 28 dic 2026, 3:10\n\n## **Contenido** {#toc}\n\n- [Errores y estabilidad](#theme-bugs_stability)\n\n\n## **Errores y estabilidad** {#theme-bugs_stability}\n\n<!--ir-theme:bugs_stability-->\n   **Errores y estabilidad.**\n      5 reseñas recientes mencionan errores y estabilidad.\n      Ventana de reseñas: 20 sept 2026 - 23 dic 2026\n      **Por qué importa:** Los usuarios mencionan crashes o inestabilidad. Trátalo como accionable solo si el volumen sube o sigue a una update; si no, suele ser ruido baseline.\n\n         **Ejemplos de reseñas:**\n            1. _Neilw1972_, 13 dic 2026, 1/5: \"Desde hace unos días mi perfil ha desaparecido de la aplicación. No puedo cambiar nada ni encontrar amigos, etc. ¿Por qué parece que quieres que los usuarios se vayan si los cambios lo han hecho mucho peor de lo que solía ser? Se esta volviendo inservible\"\n            2. _Marjoleinloes_, 20 sept 2026, 1/5: \"Esta solía ser mi aplicación más utilizada, cambié de paga a gratuita varias veces. Sin embargo, la última actualización hizo que esta aplicación fuera completamente inutilizable. Espero que vuelva a cambiar muy pronto; de lo contrario, tendré que encontrar una nueva aplicación que funcione. Lo siento, pero nunca tuve una actualización de ninguna aplicación que realmente hiciera que una aplicación pasara de ser genial a terrible. Quien decidió esto???\"\n            3. _JustKrabby_, 23 dic 2026, 3/5: \"Me encanta la aplicación, escanea muy bien y rastrea muy bien, pero últimamente he tenido el peor problema y poco a poco me está arruinando la aplicación. Constantemente salgo de mi cuenta (inicio de sesión de Google) y tengo que volver a iniciar sesión. ¡Hoy incluso comenzó a decir que necesito registrarme nuevamente! ¡Pago por una suscripción anual! Ridículo.\"\n<!--/ir-theme-->",
+  "nicheSlug": "fitness",
+  "type": "app"
+}
