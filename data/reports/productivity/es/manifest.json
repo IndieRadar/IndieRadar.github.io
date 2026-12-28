@@ -6,38 +6,38 @@
       "number": 1
     },
     {
-      "id": "32a379c1-4381-4f2b-8f45-b25826d980a2",
-      "name": "Opal",
-      "number": 2
-    },
-    {
       "id": "047af16f-3dc9-4984-a35f-d15f01312b95",
       "name": "Google Keep - Notes and lists",
-      "number": 3
+      "number": 2
     },
     {
       "id": "92cd5e1a-c78f-43c8-9f08-de608c1abca5",
       "name": "Notion: notes, tasks, AI",
-      "number": 4
+      "number": 3
     },
     {
       "id": "f848c3aa-7ac4-4fd5-95f3-4d80f9782235",
       "name": "Forest: Focus for Productivity",
-      "number": 5
+      "number": 4
     },
     {
       "id": "160ae327-eb84-4f38-ad61-2c6f12a9950c",
       "name": "Goodnotes",
-      "number": 6
+      "number": 5
     },
     {
       "id": "6677d158-de1b-4bdf-b392-7eea220f98ba",
       "name": "AnkiMobile Flashcards",
-      "number": 7
+      "number": 6
     },
     {
       "id": "e412b722-5421-4175-9f13-ac1c247f90ec",
       "name": "Trello: Daily Task Tracker",
+      "number": 7
+    },
+    {
+      "id": "32a379c1-4381-4f2b-8f45-b25826d980a2",
+      "name": "Opal",
       "number": 8
     },
     {
@@ -71,12 +71,12 @@
       "number": 14
     },
     {
-      "id": "79d34f9b-89c4-455d-8305-7c1899f559fa",
-      "name": "Evernote - Organizer notatek",
+      "id": "f85ec70d-3d67-4b16-82cb-e814b555a985",
+      "name": "Evernote",
       "number": 15
     }
   ],
-  "generatedAt": "2026-12-27T22:09:49.446Z",
+  "generatedAt": "2026-12-28T22:09:17.454Z",
   "locale": "es",
   "nicheSlug": "productivity"
 }

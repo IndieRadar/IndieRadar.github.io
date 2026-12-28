@@ -1,8 +1,8 @@
 {
   "apps": [
     {
-      "id": "4ce7c4dc-9a75-4d08-89ce-a2a5e6f3354f",
-      "name": "MyFitnessPal",
+      "id": "8c96733f-429a-4412-8617-dfce9931e307",
+      "name": "MyFitnessPal: Calorie Counter",
       "number": 1
     },
     {
@@ -11,28 +11,28 @@
       "number": 2
     },
     {
+      "id": "2e528026-bdf2-4d3e-afec-52db78d70ce3",
+      "name": "Apple Fitness",
+      "number": 3
+    },
+    {
       "id": "1cefd6c1-e54a-4970-b56f-5e56b5e90ddd",
       "name": "BetterMe",
-      "number": 3
+      "number": 4
     },
     {
       "id": "54b79b3b-c2e9-4b01-bce5-794f8968563f",
       "name": "Strava",
-      "number": 4
+      "number": 5
     },
     {
       "id": "3e6691ef-aefe-41ab-a549-91fecdc232c7",
       "name": "Samsung Health",
-      "number": 5
+      "number": 6
     },
     {
       "id": "f8c29b62-f532-44ab-83d4-e18b0a068720",
       "name": "MyFitnessPal",
-      "number": 6
-    },
-    {
-      "id": "2e528026-bdf2-4d3e-afec-52db78d70ce3",
-      "name": "Apple Fitness",
       "number": 7
     },
     {
@@ -76,7 +76,7 @@
       "number": 15
     }
   ],
-  "generatedAt": "2026-12-27T22:10:19.293Z",
+  "generatedAt": "2026-12-28T22:09:41.278Z",
   "locale": "en",
   "nicheSlug": "fitness"
 }

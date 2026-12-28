@@ -1,0 +1,10 @@
+{
+  "appId": "8c96733f-429a-4412-8617-dfce9931e307",
+  "appIndex": 1,
+  "appName": "MyFitnessPal: Calorie Counter",
+  "generatedAt": "2026-12-28T22:09:41.278Z",
+  "locale": "en",
+  "markdown": "# MyFitnessPal: Calorie Counter · Fitness\n\nGenerated: Dec 29, 2026, 3:09 AM\n\n## **Contents** {#toc}\n\n- [Bugs and stability](#theme-bugs_stability)\n\n\n## **Bugs and stability** {#theme-bugs_stability}\n\n<!--ir-theme:bugs_stability-->\n   **Bugs and stability.**\n      9 recent review(s) mention bugs and stability.\n      Review window: Aug 4, 2026 - Dec 28, 2026\n      **Why it matters:** Users mention crashes or instability. Treat as actionable only when volume spikes or follows an update; otherwise it is often baseline noise.\n\n         **Review examples:**\n            1. _Kristen McLean_, Dec 28, 2026, 1/5: \"Crashes so consistently, it's unusable.\"\n            2. _Abigail Grigsby_, Dec 25, 2026, 1/5: \"this app crashes everytime I try to adjust the serving size of the food. I keep waiting for it to be resolved, but this has been happening consistently, every day for the past 2 weeks. I can't believe I spent almost $90 on this.\"\n            3. _Isaac Smith_, Dec 24, 2026, 1/5: \"Genuinely crashes more than any other app I have ever used. This is a silly, poorly designed calorie counter... Why exactly does this crash more than any game I've ever tried? If I got a dollar for every time it failed, crashed, shut down, or did some other stupid glitch, I'd have anough money for a lifetime membership... Just bad, try something else. EDIT: Year later. Still a glitchy, crashing mess. Bad app, lazy devs...\"\n<!--/ir-theme-->",
+  "nicheSlug": "fitness",
+  "type": "app"
+}
