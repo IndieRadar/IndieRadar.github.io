@@ -36,7 +36,7 @@
       "number": 7
     },
     {
-      "id": "e171c386-be10-4ba9-8c91-474f9a0c1ef2",
+      "id": "c4d4453b-9885-4583-9841-232133f49fdf",
       "name": "HabitTick",
       "number": 8
     },
@@ -56,8 +56,8 @@
       "number": 11
     },
     {
-      "id": "942894f8-b11a-482b-9621-14c2236a0d9e",
-      "name": "Kubbo",
+      "id": "8efd6ee0-a571-4011-9109-fbe9976fcd9a",
+      "name": "Kubbo: Habit Tracker & Streak",
       "number": 12
     },
     {
@@ -76,7 +76,7 @@
       "number": 15
     }
   ],
-  "generatedAt": "2026-12-31T22:10:58.814Z",
+  "generatedAt": "2027-01-01T22:10:24.255Z",
   "locale": "de",
   "nicheSlug": "habit-tracker"
 }
